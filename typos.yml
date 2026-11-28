@@ -1,4 +1,8 @@
 matches:
+  - triggers: ['lto']
+    replace: "lot"
+    word: true
+    propagate_case: true
   - triggers: ['mont']
     replace: "month"
     word: true
