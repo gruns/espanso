@@ -1,4 +1,8 @@
 matches:
+  - triggers: ['/goggles', '\goggles']
+    replace: "🥽"
+    word: true
+    propagate_case: false
   - triggers: ['/candle', '\candle']
     replace: "🕯️"
     word: true
