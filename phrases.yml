@@ -219,6 +219,9 @@ matches:
     replace: "again"
     word: true
     propagate_case: true
+  - triggers: ['thrin']
+    replace: "therein"
+    word: true
   - triggers: ['thrll']
     replace: "there'll"
     word: true
