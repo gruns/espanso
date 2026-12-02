@@ -1521,7 +1521,7 @@ matches:
     replace: "within"
     word: true
     propagate_case: true
-  - triggers: ['havent']
+  - triggers: ['hvnt', 'havent']
     replace: "haven't"
     word: true
     propagate_case: true
