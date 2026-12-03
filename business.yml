@@ -10,6 +10,10 @@ matches:
     replace: "manufacturers"
     word: true
     propagate_case: true
+  - triggers: ['mfring']
+    replace: "manufacturing"
+    word: true
+    propagate_case: true
   - triggers: ['revn']
     replace: "revenue"
     word: true
