@@ -1565,6 +1565,10 @@ matches:
     replace: "although"
     word: true
     propagate_case: true
+  - triggers: ['/infinity', '\infinity']
+    replace: "∞"
+    word: true
+    propagate_case: true
   - triggers: ['perm']
     replace: "permission"
     word: true
