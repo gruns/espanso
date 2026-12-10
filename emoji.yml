@@ -907,7 +907,7 @@ matches:
     replace: "‍🌭"
     word: true
     propagate_case: false
-  - triggers: ['/tombstone', '\tombstone', '/gravestone', '\gravestone']
+  - triggers: ['/grave', '\grave', '/tombstone', '\tombstone', '/gravestone', '\gravestone']
     replace: "‍🪦"
     word: true
     propagate_case: false
