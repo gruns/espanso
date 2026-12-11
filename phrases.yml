@@ -1601,6 +1601,10 @@ matches:
     replace: "you'll"
     word: true
     propagate_case: true
+  - triggers: ['expd']
+    replace: "experienced"
+    word: true
+    propagate_case: true
   - triggers: ['evts']
     replace: "events"
     word: true
