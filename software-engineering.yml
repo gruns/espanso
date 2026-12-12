@@ -3,6 +3,10 @@ matches:
     replace: "confidential kubernetes"
     word: true
     propagate_case: true
+  - triggers: ['enct']
+    replace: "encrypt"
+    word: true
+    propagate_case: true
   - triggers: ['confd']
     replace: "confidential"
     word: true
