@@ -47,6 +47,10 @@ matches:
     replace: "canceled"
     word: true
     propagate_case: true
+  - triggers: ['embarass']
+    replace: "embarrass"
+    word: true
+    propagate_case: true
   - triggers: ['embrassed', 'embarassed']
     replace: "embarrassed"
     word: true
