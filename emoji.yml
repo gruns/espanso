@@ -1231,7 +1231,7 @@ matches:
     replace: "🤩"
     word: true
     propagate_case: false
-  - triggers: ['/metal', '\metal', '/rock', '\rock']
+  - triggers: ['/metal', '\metal']
     replace: "🤘"
     word: true
     propagate_case: false
