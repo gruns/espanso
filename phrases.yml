@@ -1629,6 +1629,10 @@ matches:
     replace: "through"
     word: true
     propagate_case: true
+  - triggers: ['mtns']
+    replace: "mountains"
+    word: true
+    propagate_case: true
   - triggers: ['exp']
     replace: "experience"
     word: true
