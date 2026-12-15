@@ -1641,6 +1641,10 @@ matches:
     replace: "people"
     word: true
     propagate_case: true
+  - triggers: ['inexp']
+    replace: "inexperience"
+    word: true
+    propagate_case: true
   - triggers: ['ppls', "ppl's"]
     replace: "people's"
     word: true
