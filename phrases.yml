@@ -1661,6 +1661,9 @@ matches:
     replace: "permissions"
     word: true
     propagate_case: true
+  - triggers: ['dms']
+    replace: "DMs"
+    word: true
   - triggers: ['dmd']
     replace: "DM'd"
     word: true
