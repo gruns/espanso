@@ -1675,6 +1675,10 @@ matches:
     replace: "averaging"
     word: true
     propagate_case: true
+  - triggers: ['avgd']
+    replace: "averaged"
+    word: true
+    propagate_case: true
   - triggers: ['avg']
     replace: "average"
     word: true
