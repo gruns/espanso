@@ -294,6 +294,10 @@ matches:
     replace: "reference"
     word: true
     propagate_case: true
+  - triggers: ['disadvtg', 'disadvntg']
+    replace: "disadvantage"
+    word: true
+    propagate_case: true
   - triggers: ['refcs']
     replace: "references"
     word: true
