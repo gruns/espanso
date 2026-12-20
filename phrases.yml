@@ -298,6 +298,10 @@ matches:
     replace: "disadvantage"
     word: true
     propagate_case: true
+  - triggers: ['disadvtgs']
+    replace: "disadvantages"
+    word: true
+    propagate_case: true
   - triggers: ['refcs']
     replace: "references"
     word: true
