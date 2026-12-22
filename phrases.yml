@@ -1723,6 +1723,10 @@ matches:
     replace: "doubletake"
     word: true
     propagate_case: true
+  - triggers: ['dbly']
+    replace: "doubly"
+    word: true
+    propagate_case: true
   - triggers: ['dbld']
     replace: "doubled"
     word: true
