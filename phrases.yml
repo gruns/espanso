@@ -1767,6 +1767,10 @@ matches:
     replace: "differentiation"
     word: true
     propagate_case: true
+  - triggers: ['diffing']
+    replace: "differing"
+    word: true
+    propagate_case: true
   - triggers: ['difftly']
     replace: "differently"
     word: true
