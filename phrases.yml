@@ -1763,6 +1763,10 @@ matches:
     replace: "different"
     word: true
     propagate_case: true
+  - triggers: ['diffn', 'diffttn']
+    replace: "differentiation"
+    word: true
+    propagate_case: true
   - triggers: ['difftly']
     replace: "differently"
     word: true
