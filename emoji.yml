@@ -1,4 +1,8 @@
 matches:
+  - triggers: ['/tuxedo', '\tuxedo']
+    replace: "🤵‍♂️"
+    word: true
+    propagate_case: false
   - triggers: ['/captain', '\captain']
     replace: "👨🏻‍✈️"
     word: true
