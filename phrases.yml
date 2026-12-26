@@ -1771,6 +1771,10 @@ matches:
     replace: "differing"
     word: true
     propagate_case: true
+  - triggers: ['impltr']
+    replace: "implementor"
+    word: true
+    propagate_case: true
   - triggers: ['difftly']
     replace: "differently"
     word: true
