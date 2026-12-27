@@ -515,6 +515,10 @@ matches:
     replace: "🟡"
     word: true
     propagate_case: false
+  - triggers: ['/oc', '\oc', '/ocircle', '\ocircle']
+    replace: "🟠"
+    word: true
+    propagate_case: false
   - triggers: ['/camel', '\camel']
     replace: "🐪"
     word: true
