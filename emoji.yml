@@ -519,6 +519,10 @@ matches:
     replace: "🟠"
     word: true
     propagate_case: false
+  - triggers: ['/rc', '\rc', '/rcircle', '\rcircle']
+    replace: "🔴"
+    word: true
+    propagate_case: false
   - triggers: ['/camel', '\camel']
     replace: "🐪"
     word: true
