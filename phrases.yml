@@ -1807,7 +1807,7 @@ matches:
     replace: "screenshot"
     word: true
     propagate_case: true
-  - triggers: ['w/', 'w']
+  - triggers: ['w', 'w/']
     replace: "with"
     word: true
     propagate_case: true
